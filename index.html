@@ -10,11 +10,13 @@ model-viewer{width:100%;height:100dvh;background:#8edfff;--poster-color:#8edfff}
 button{pointer-events:auto;min-height:44px;padding:0 16px;border:2px solid #33262e;border-radius:22px;background:#fff;color:#33262e;font-family:inherit;font-size:15px;font-weight:600;line-height:1;cursor:pointer}
 button[aria-pressed=true]{background:#fbf37a}button:focus-visible{outline:3px solid #b51f92;outline-offset:2px}
 #ar{position:absolute;top:max(16px,env(safe-area-inset-top));right:16px;background:#b51f92;color:#fff}
+#terms{position:absolute;left:16px;top:max(16px,env(safe-area-inset-top));line-height:44px;color:#33262e;font-size:14px}
 </style></head><body>
 <model-viewer id="mv" alt="白衣を着たちびキャラ「ちたまちゃん」の3Dモデル" src="models/chitama_show.glb" ios-src="models/chitama_show.usdz"
  ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" camera-controls touch-action="pan-y" autoplay
  camera-orbit="12deg 85deg 1.5m" camera-target="0m 0.255m 0m" field-of-view="24deg" min-camera-orbit="auto auto 0.6m" max-camera-orbit="auto 100deg 3m"
  shadow-intensity="0.6" tone-mapping="neutral" interaction-prompt="none">
+ <a id="terms" href="terms.html">利用規約</a>
  <button slot="ar-button" id="ar">ARで見る</button>
  <div id="ui"><div id="moves" role="group" aria-label="モーション"></div></div>
 </model-viewer>
